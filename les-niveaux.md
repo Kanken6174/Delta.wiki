@@ -72,3 +72,8 @@ Ce fichier permet d'éditer le niveau comme l'utilisateur le souhaite, et cela e
 les variables suivantes sont celles qui sont sensée être modifiées par un utilisateur, voici leur rôle:
 
 - `StartTargetAmount` définit le nombre de cibles qui seront générées au début du niveau (allant de `0` à `max_int`)
+- `StartTargetZ` définit la distance à laquelle les cibles apparaîtront initialement (rappel, la distance minimal avant qu'une cible disparaisse et fasse des dégâts au joueur est de `3` (allant de `0` à `max_int`)
+- `TargetSpawnDelay` définit le délai entre chaque apparition de cible (allant de `0` à `max_int`)
+- `TargetSpeed` donne la vitesse à laquelle les cibles se rapprochent du joueur (si nombre négatif) ou... s'éloignent? (nombre positif)
+- `BonusChance` donne la chance de faire apparaître un bonus au lieu d'une cible (allant de `0` à `1`)
+- `PlayerLives`

@@ -97,3 +97,12 @@ Comme tout bon jeu de tir les armes ont un grand impact sur la partie, voici une
 "FireRate": 50
 ```
 
+tout ici peut être modifié pour changer le comportement de l'arme. Vous pouvez même changer son type.
+dans l'espace de noms `Game.Model.Weapons.` les types `Carabine`,`Gun`,`Minigun` et `Handgun` ont tous le même comportement, seules leurs valeurs par défaut changent qui seront réécrites par ce fichier de toute manière. le type `Gun` ne doit **jamais** être utilisé car il est abstrait. Le type `Shotgun` en revanche va tirer plusieurs projectiles à la fois.
+
+- `lastFired` n'a pas d'importance, c'est un compteur pour donner un cooldown aux tirs (inutile sauf si vous voulez bloquer l'arme au début en mettant un nombre négatif [millisecondes])
+- `PowerLevel` est également inutile au joueur car il est utilisé dans des cas particuliers pour les armes par défaut.
+- `Munitions`, idem, c'est un cas particulier peu ou pas intéressant, les armes de ce jeu n'ont pas de munitions.
+
+- `Spread` est intéressant, il représente la déviation maximale en X et en Y que l'arme peut avoir quand elle tire un projectile (ce sera randomisé à moins de <`Spread`> distance de la crosshair) (chiffre entier sans virgule)
+- `FireRate` est aussi intéressant car il change le délai de tir de l'arme. un délai plus court fera tirer l'arme plus vite (en millisecondes, sans chiffre à virgule)

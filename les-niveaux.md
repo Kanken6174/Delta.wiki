@@ -81,3 +81,16 @@ les variables suivantes sont celles qui sont sensée être modifiées par un uti
 - `LevelName` donne le nom qui sera affiché en jeu pour ce niveau, il est conseillé de mettre le même nom sur le fichier json pour simplifier les choses mais ce n'est pas strictement requis.
 - `Gravity` donne la déviation d'accélération sur l'axe X (négative ou positive) (c'est très similaire à du vent dans son comportement)
 - `Wind` donne la déviation d'accélération sur l'axe Y (- ou +), comme de la gravité
+
+## partie 2 - les armes
+
+Comme tout bon jeu de tir les armes ont un grand impact sur la partie, voici une arme type (dans la liste d'armes `PossibleWeapons`)
+
+```json
+"$type": "Game.Model.Weapons.Minigun, monoDelta",
+"lastFired": 0.0,
+"PowerLevel": 0,
+"Munitions": 0,
+"Spread": 100,
+"FireRate": 50
+```

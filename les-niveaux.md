@@ -76,4 +76,8 @@ les variables suivantes sont celles qui sont sensée être modifiées par un uti
 - `TargetSpawnDelay` définit le délai entre chaque apparition de cible (allant de `0` à `max_int`)
 - `TargetSpeed` donne la vitesse à laquelle les cibles se rapprochent du joueur (si nombre négatif) ou... s'éloignent? (nombre positif)
 - `BonusChance` donne la chance de faire apparaître un bonus au lieu d'une cible (allant de `0` à `1`)
-- `PlayerLives`
+- `PlayerLives` donne le nombre de vies que le joueur a au début du niveau
+- `WinScore` donne le score à partir duquel le jeu considère que le joueur a gagné
+- `LevelName` donne le nom qui sera affiché en jeu pour ce niveau, il est conseillé de mettre le même nom sur le fichier json pour simplifier les choses mais ce n'est pas strictement requis.
+- `Gravity` donne la déviation d'accélération sur l'axe X (négative ou positive) (c'est très similaire à du vent dans son comportement)
+- `Wind` donne la déviation d'accélération sur l'axe Y (- ou +), comme de la gravité

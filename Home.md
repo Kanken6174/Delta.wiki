@@ -1,0 +1,1 @@
+This is the MonoDelta wiki, it holds documentations about things like levels

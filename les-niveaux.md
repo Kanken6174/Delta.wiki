@@ -51,3 +51,24 @@ voici un exemple de fichier de niveau:
     "StartingGunIndex": 0
 }
 ```
+
+Ce fichier permet d'éditer le niveau comme l'utilisateur le souhaite, et cela en deux parties:
+
+## partie 1: les variables de jeu
+
+```json
+    "StartTargetAmount": 1.0,
+    "StartTargetZ": 10.0,
+    "TargetSpawnDelay": 100,
+    "TargetSpeed": -0.025,
+    "BonusChance": 0.01,
+    "PlayerLives": 3,
+    "WinScore": 2500.0,
+    "LevelName": "windmill",
+    "Gravity": 0.0,
+    "Wind": 0.05,
+```
+
+les variables suivantes sont celles qui sont sensée être modifiées par un utilisateur, voici leur rôle:
+
+- `StartTargetAmount` définit le nombre de cibles qui seront générées au début du niveau (allant de `0` à `max_int`)
